@@ -160,7 +160,7 @@ export default function App() {
       price: String(item.price),
       description: item.description,
       image: item.image || DEFAULT_IMAGE,
-    });
+    });  
 
     setShowForm(true);
   }
